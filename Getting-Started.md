@@ -1,5 +1,3 @@
-# Getting Started
-
 Firstly, you should clone this repository to your own project. 
 
 ## Packages
